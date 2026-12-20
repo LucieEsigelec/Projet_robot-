@@ -8,6 +8,7 @@
 
 ## 📺 Démonstration & Aperçu
 
+![photo labyrinthe](/photo_labyrinthe.jpeg)
 
 *Pour voir la vidéo  du parcours du robot : [Cliquez ici pour voir la vidéo](https://youtube.com/shorts/RvMyh16eWAE?feature=share)*
 
