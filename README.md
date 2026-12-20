@@ -8,7 +8,11 @@
 
 ## 📺 Démonstration & Aperçu
 
-![photo labyrinthe](/photo_labyrinthe.jpeg)
+
+  <img src="/photo_robot.png" alt="photo robot" width="45%" />
+  &nbsp; &nbsp;
+  <img src="/photo_labyrinthe.png" alt="photo labyrinthe" width="45%" />
+
 
 *Pour voir la vidéo  du parcours du robot : [Cliquez ici pour voir la vidéo](https://youtube.com/shorts/RvMyh16eWAE?feature=share)*
 
@@ -16,7 +20,7 @@
 
 ## 🎯 Le Défi & Objectifs
 
-Dans le cadre de notre formation à l'**ESIGELEC**, notre équipe de 6 étudiants a disposé de 10 jours pour rendre un robot entièrement autonome face à trois défis majeurs :
+Dans le cadre de notre formation à l'**ESIGELEC**, notre équipe de 6 étudiants a disposé de 20h étalées sur 10 jours pour rendre un robot entièrement autonome face à trois défis majeurs :
 1. **Navigation autonome** dans un labyrinthe inconnu sans cartographie préalable.
 2. **Évitement d'obstacles total** (murs, obstacles mobiles, détection du vide/trous).
 3. **Reconnaissance de l'objectif** (photorésistance) et auto-correction pour un arrêt précis sur la cible lumineuse.
@@ -25,7 +29,7 @@ Dans le cadre de notre formation à l'**ESIGELEC**, notre équipe de 6 étudiant
 
 ## 💼 Compétences & Méthodologie
 
-![Compétences et méthodologie du projet Robotique](assets/skills_robotique.png)
+![Compétences et méthodologie du projet Robotique](/competences_projet_robot.jpeg)
 
 ---
 
