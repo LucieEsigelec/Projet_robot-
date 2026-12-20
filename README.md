@@ -8,10 +8,8 @@
 
 ## 📺 Démonstration & Aperçu
 
-<!-- Option A : GIF animé si tu convertis ta vidéo, ou capture d'écran cliquable -->
-![Démonstration du robot autonome](assets/demo_robot.gif)
 
-*Pour voir la vidéo complète du parcours du robot : [Cliquez ici pour voir la vidéo / Lien LinkedIn ou YouTube]*
+*Pour voir la vidéo  du parcours du robot : [Cliquez ici pour voir la vidéo](https://youtube.com/shorts/RvMyh16eWAE?feature=share)*
 
 ---
 
