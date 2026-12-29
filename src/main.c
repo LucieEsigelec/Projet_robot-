@@ -136,7 +136,7 @@ void demiTour() {
 
 int trou_detecte(void)
 {
-    float t = lire_tension(2);   // A2 : capteur de lumière au sol
+    float t = lire_tension(2);   // A2 : capteur de lumiÃ¨re au sol
     return (t < SEUIL_TROU);
 }
 
