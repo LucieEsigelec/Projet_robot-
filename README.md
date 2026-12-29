@@ -54,6 +54,18 @@ Le développement a été réalisé sous **Code Composer Studio (CCS)** en langa
   - *Mode arrêt sécurisé*
 
 ---
+## 💻 Code source (`src/`)
+
+Des morceaux de code embarqué développé en C sous **Code Composer Studio (CCS)** pour le microcontrôleur **MSP430G2553** sont disponibles dans le dossier [`src/`](src/) :
+
+- [`src/main.c`](src/main.c) : programme principal (machine à états finis, logique de navigation dans le labyrinthe, évitement d'obstacles, pilotage PWM des moteurs et arrêt sur la cible lumineuse).
+- [`src/ADC.c`](src/ADC.c) & [`src/ADC.h`](src/ADC.h) : configuration et fonctions de lecture de l'ADC10 (conversion analogique-numérique) pour acquérir les valeurs des capteurs infrarouges et des photorésistances.
+- [`src/lnk_msp430g2553.cmd`](src/lnk_msp430g2553.cmd) : fichier de liaison mémoire (*linker command file*) spécifique au MSP430G2553.
+
+> *Note : ce code est compilé et flashé directement sur la carte MSP430G2553 via Code Composer Studio ; il est donc consultable ici à titre de référence technique et ne s'exécute pas sans le robot et ses capteurs.*
+
+
+---
 
 ## 👥 Équipe & Collaboration
 
